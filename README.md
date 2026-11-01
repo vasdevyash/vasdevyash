@@ -48,6 +48,7 @@ Finance student at **NMIMS Mumbai**, MBA in Business Analytics (batch of 2027). 
 <p>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black" alt="KNIME" />
   <img src="https://img.shields.io/badge/Machine_Learning-00599C?style=for-the-badge" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/Financial_Modelling-0c0b0a?style=for-the-badge" alt="Financial Modelling" />
 </p>
