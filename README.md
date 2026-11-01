@@ -33,7 +33,7 @@ Finance student at **NMIMS Mumbai**, MBA in Business Analytics (batch of 2027). 
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,mysql,excel,powerbi,obsidian,git,github,vscode&theme=dark" alt="Skill icons" />
+    <img src="https://skillicons.dev/icons?i=py,mysql,obsidian,git,github,vscode&theme=dark" alt="Skill icons" />
   </a>
 </p>
 
