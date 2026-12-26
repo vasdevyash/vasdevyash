@@ -44,6 +44,16 @@ Finance student at **NMIMS Mumbai**, MBA in Business Analytics (batch of 2027). 
   <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge" alt="VBA" />
 </p>
 
+### Python Libraries
+<p>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/yfinance-4b4b4b?style=for-the-badge" alt="yfinance" />
+  <img src="https://img.shields.io/badge/backtesting.py-1a1a1a?style=for-the-badge" alt="backtesting.py" />
+</p>
+
 ### Analytics & Modelling
 <p>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
